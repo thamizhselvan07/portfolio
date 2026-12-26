@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06080b">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="{{url}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="https://thamizhselvan-gopi.vercel.app/assets/web.webp">
+  <meta property="og:image:alt" content="Dew on a silver web">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+  <link rel="preload" href="/fonts/BebasNeue_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"Person","url":"https://thamizhselvan-gopi.vercel.app/",
+    "name":"Thamizhselvan Gopi","jobTitle":"AI Engineer and Backend Developer",
+    "affiliation":{"@type":"CollegeOrUniversity","name":"Chennai Institute of Technology"},
+    "sameAs":["https://github.com/thamizhselvan07","https://www.linkedin.com/in/thamizh-selvan-gopi-7435a2310/","https://leetcode.com/u/thamizhselvan6/","https://www.codechef.com/users/thamizhselvan6"]
+  }
+  </script>
+</head>
+<body class="page-{{key}}">
+<a class="skip" href="#main">Skip to content</a>
+{{icons}}
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="/" aria-label="Thamizhselvan Gopi, home"><img src="/assets/mark.svg" alt="" width="37" height="37">TSG</a>
+    <button id="toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main">
+      {{navigation}}
+    </nav>
+    <a class="talk" href="/contact" {{contact}}>Let’s talk <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{body}}
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Thamizhselvan Gopi</span>
+    <button class="trail-toggle" hidden type="button" aria-pressed="true" aria-label="Web trail"><span>Web trail</span><i aria-hidden="true"></i></button>
+    <a href="{{next}}">{{nextLabel}} <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

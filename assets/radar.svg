@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="metal" x2=".18" y2="1">
+      <stop stop-color="#fff"/><stop offset=".3" stop-color="#9ca1ac"/><stop offset=".68" stop-color="#f5f6fc"/><stop offset="1" stop-color="#626772"/>
+    </linearGradient>
+    <linearGradient id="plate" x2="1" y2=".74"><stop stop-color="#565a61"/><stop offset=".54" stop-color="#161619"/><stop offset="1" stop-color="#303035"/></linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#fff" opacity=".18"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path fill="url(#grid)" d="M0 0H560V260H0z"/>
+  <defs>
+    <linearGradient id="beam" x1="1" y1="0" x2=".45" y2=".7"><stop stop-color="#f3f8ff" stop-opacity=".8"/><stop offset="1" stop-color="#879cb6" stop-opacity="0"/></linearGradient>
+    <g id="ping"><circle r="11" fill="#e4f2ff" filter="url(#glow)"/><circle r="5" fill="white"/></g>
+  </defs>
+  <g stroke="url(#metal)" transform="translate(280 135) scale(1 .61)">
+    <circle r="56" stroke-width="1.4" />
+    <circle r="95" stroke-width="1.4" stroke-dasharray="2 7"/>
+    <circle r="138" stroke-width="1.4" />
+    <circle r="151" stroke-width="1.4" stroke-dasharray="2 7"/>
+    <circle r="156" stroke-width="3" />
+    <circle r="190" stroke-width="1.4" stroke-dasharray="2 7"/>
+    <path d="M0-194V194M-192 0H192M-136-136 136 136M-136 136 136-136" stroke="#a5b7d1" opacity=".48"/>
+    <path d="M0 0 34-151A155 155 0 0 0-146-52Z" fill="url(#beam)" stroke="none"/>
+    <path d="M0 0 35-153" stroke="white" stroke-width="3"/>
+  </g>
+  <use href="#ping" x="280" y="135"/><use href="#ping" x="249" y="86"/><use href="#ping" x="352" y="164"/><use href="#ping" x="164" y="126"/>
+  <path d="M125 155a161 98 0 0 0 311-5M128 165a161 98 0 0 0 302 5" stroke="#a7b7c8" fill="none" opacity=".56"/>
+</svg>
