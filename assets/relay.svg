@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="metal" x2=".18" y2="1">
+      <stop stop-color="#fff"/><stop offset=".3" stop-color="#9ca1ac"/><stop offset=".68" stop-color="#f5f6fc"/><stop offset="1" stop-color="#626772"/>
+    </linearGradient>
+    <linearGradient id="plate" x2="1" y2=".74"><stop stop-color="#565a61"/><stop offset=".54" stop-color="#161619"/><stop offset="1" stop-color="#303035"/></linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#fff" opacity=".18"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path fill="url(#grid)" d="M0 0H560V260H0z"/>
+  <defs>
+    <path id="cross" d="M246 48Q246 38 256 38H304Q314 38 314 48V95H361Q371 95 371 105V153Q371 163 361 163H314V210Q314 220 304 220H256Q246 220 246 210V163H199Q189 163 189 153V105Q189 95 199 95H246Z"/>
+    <path id="pulse" d="M0 137H210l12-14 13 14h21l14-46 16 80 15-55 12 21h30l10-10 10 10h197"/>
+  </defs>
+  <g stroke="url(#metal)">
+    <use href="#cross" transform="translate(5 7)" opacity=".32"/>
+    <use href="#cross" transform="translate(3 4)" opacity=".6"/>
+    <use href="#cross" fill="url(#plate)" stroke-width="2"/>
+  </g>
+  <use href="#pulse" stroke="#eee" filter="url(#glow)" stroke-width="6" opacity=".52"/>
+  <use href="#pulse" stroke="white" stroke-width="3"/>
+  <circle cx="120" cy="137" r="5" fill="white"/>
+  <circle cx="432" cy="137" r="5" fill="white"/>
+</svg>
