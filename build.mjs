@@ -24,8 +24,8 @@ const pages = [
 function projectCard(p, index) {
   const code = github + '/' + p.repo;
   const action = p.demo
-    ? `<a aria-label="Try ${p.name}" href="${p.demo}">Live demo ${icon('external')}</a>`
-    : `<button hidden data-dialog="${p.art}" aria-haspopup="dialog" aria-label="Read about ${p.name}">Project details ${icon('arrow')}</button>`;
+    ? `<a aria-label="Live demo of ${p.name}" href="${p.demo}">Live demo ${icon('external')}</a>`
+    : `<button hidden data-dialog="${p.art}" aria-haspopup="dialog" aria-label="Project details for ${p.name}">Project details ${icon('arrow')}</button>`;
   const dialog = p.details ? `
     <dialog id="${p.art}" aria-labelledby="${p.art}-title">
       <div class="dialog-inner">
@@ -45,7 +45,7 @@ function projectCard(p, index) {
         <p>${p.description}</p>
         <p class="stack">${p.stack}</p>
         <div class="project-links">${action}
-          <a href="${code}" aria-label="${p.name} source on GitHub">${icon('github')} Code</a>
+          <a href="${code}" aria-label="Code for ${p.name} on GitHub">${icon('github')} Code</a>
         </div>
       </div>${dialog}
     </article>`;
@@ -55,7 +55,9 @@ function credentialCard(c, index) {
   const badge = c.href
     ? `<img class="badge" src="${c.image}" referrerpolicy="no-referrer" alt="${c.name} badge" width="150" height="150" ${index > 2 ? 'loading="lazy"' : ''}>`
     : '';
-  const action = c.href ? link(c.href,'View credential') : '<span class="course-note">Course completed</span>';
+  const action = c.href
+    ? `<a class="sub-link" href="${c.href}" aria-label="View credential for ${c.name}">View credential ${icon('external')}</a>`
+    : '<span class="course-note">Course completed</span>';
   return `
     <article class="credential" data-field="${c.field}">
       <div class="badge-art">
