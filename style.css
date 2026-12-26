@@ -379,3 +379,42 @@ html:has(dialog[open]) {overflow:hidden}
 @media (forced-colors:active) {
   .hero h1 span {-webkit-text-fill-color:currentColor}
 }
+
+/* Home introduction */
+.hero .intro {
+  text-align:center;
+  margin-block:auto;
+  padding-block:clamp(48px,8svh,96px) 26px;
+}
+.hero h1,.hero h1 span,.hero .summary {margin-inline:auto}
+.hero .summary {max-width:490px;text-wrap:balance}
+.hero .actions {justify-content:center}
+.hero .hero-graphic {
+  inset:0;
+  height:auto;
+  mask-image:radial-gradient(ellipse at center,#0001 10%,#0004 43%,#000 86%);
+}
+.hero .hero-graphic img {object-position:72% center}
+.hero .btn:not(.primary):not(:hover) {background:#06080bbf}
+@media (max-width:700px) {
+  .hero .intro {padding-block:48px 16px}
+}
+
+/* Let's Talk artwork */
+.contact::after {
+  content:"";
+  position:absolute;
+  top:50%;
+  left:74%;
+  width:min(51vw,max(390px,calc(100svh - var(--bar) - 82px)),820px);
+  aspect-ratio:1;
+  transform:translate(-50%,-50%);
+  mask-image:linear-gradient(black 71%,transparent 100%);
+  background:url(/assets/spider-man.svg) center top/contain no-repeat;
+  pointer-events:none;
+  z-index:-1;
+}
+@media (max-width:840px) {
+  .contact {padding-top:clamp(235px,44svh,390px)}
+  .contact::after {top:0;transform:translateX(-50%);left:50%;width:min(92vw,clamp(235px,44svh,390px))}
+}

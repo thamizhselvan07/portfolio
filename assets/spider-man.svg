@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 0 600 600">
+<defs>
+  <radialGradient id="suit" cx=".37" cy=".33" r=".68">
+    <stop stop-color="#273547"/><stop offset=".6" stop-color="#101722"/><stop offset=".92" stop-color="#04070b"/><stop offset="1" stop-color="#46586b"/>
+  </radialGradient>
+  <linearGradient id="chrome" x2=".25" y2="1">
+    <stop stop-color="#52627a"/><stop offset=".26" stop-color="#ebfaff"/><stop offset=".54" stop-color="#819db8"/><stop offset="1" stop-color="#273545"/>
+  </linearGradient>
+  <linearGradient id="lens" x2=".3" y2="1">
+    <stop stop-color="#7689a3"/><stop offset=".4" stop-color="#fff"/><stop offset=".75" stop-color="#dbefff"/><stop offset="1" stop-color="#70879d"/>
+  </linearGradient>
+  <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+    <path d="M0 0L4 4M0 4L4 0" stroke="#a0b8d5" stroke-width=".55" opacity=".18"/>
+  </pattern>
+  <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <path id="head" d="M0 71C-93 71-150 130-149 235Q-147 289-125 343C-116 375-107 402-85 424L-53 456Q-34 475 0 475Q34 475 53 456L85 424C107 402 116 375 125 343Q147 289 149 235C150 130 93 71 0 71Z"/>
+  <clipPath id="cut"><use href="#head"/></clipPath>
+  <path id="glass" d="M19 309C32 271 89 255 134 200C117 235 137 325 73 337Q37 344 19 309Z"/>
+  <g id="side">
+    <g fill="none" stroke="#92abc6" stroke-width="1.65" opacity=".55">
+      <path d="M0 303Q35 163 62 65M0 303Q79 148 125 104M0 303L152 154M0 303L156 275M0 303L135 353M0 303L112 414M0 303L58 466"/>
+      <path d="M0 119Q29 124 49 105Q77 128 102 130Q113 163 133 173Q137 216 151 253M0 168Q18 171 36 153Q52 173 81 159Q92 191 114 191Q115 219 146 230M0 213Q14 212 24 200Q37 213 58 198Q63 221 88 216M0 253Q8 252 13 244Q22 254 34 239Q41 249 51 253M0 279L7 275L17 271L28 273"/>
+      <path d="M0 335Q5 330 11 333Q15 324 23 326L32 315M0 374Q10 364 24 369Q32 353 49 352Q59 331 75 331M0 414Q15 399 38 409Q47 386 79 382Q88 351 126 349M0 452Q21 432 51 444Q60 414 99 402Q105 377 118 373"/>
+    </g>
+    <path fill="#020307" stroke="url(#chrome)" stroke-width="2" d="M7 308C21 259 94 237 143 171C127 226 153 329 83 349Q31 362 7 308Z"/>
+    <use href="#glass" fill="#c4e6ff" filter="url(#bloom)" opacity=".5"/>
+    <use href="#glass" fill="url(#lens)" stroke="white" stroke-width="1.5"/>
+  </g>
+</defs>
+<path d="M-92 357L-108 438Q-155 472-213 491Q-268 511-299 603H299Q268 511 213 491Q155 472 108 438L92 357Z" fill="url(#suit)" stroke="url(#chrome)" stroke-width="2"/>
+<g fill="none" stroke="url(#chrome)" stroke-width="1.45" opacity=".55">
+<path d="M-247 511Q-164 525 0 596Q164 525 247 511M-170 476Q-118 484 0 562Q118 484 170 476M-211 493L-74 601M211 493L74 601M-116 430L-33 601M116 430L33 601"/>
+</g>
+<use href="#head" fill="url(#suit)" stroke="url(#chrome)" stroke-width="3"/>
+<use href="#head" fill="url(#weave)"/>
+<g clip-path="url(#cut)">
+<path d="M0 71V475" stroke="#97adc4" stroke-width="1.6" opacity=".5"/>
+<use href="#side"/><use href="#side" transform="scale(-1 1)"/>
+</g>
+</svg>
