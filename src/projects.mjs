@@ -12,7 +12,7 @@ export default [
   {
     name: 'ZeroWasteX', category: 'Food rescue', art: 'rescue', repo: 'ZeroWasteX',
     description: 'Volunteers can find surplus meals nearby, reserve portions before the pickup deadline and confirm collection on a shared board.',
-    stack: 'React · Flask · MongoDB', demo: 'https://zero-waste-x.vercel.app/demo'
+    stack: 'React · Flask · MongoDB', demo: 'https://zero-waste-x.vercel.app/', linkLabel: 'Live site'
   },
   {
     name: 'PredictEd', category: 'Adaptive learning', art: 'study', repo: 'PredictEd',

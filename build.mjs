@@ -24,7 +24,7 @@ const pages = [
 function projectCard(p, index) {
   const code = github + '/' + p.repo;
   const action = p.demo
-    ? `<a aria-label="Live demo of ${p.name}" href="${p.demo}">Live demo ${icon('external')}</a>`
+    ? `<a aria-label="${p.linkLabel || "Live demo"} of ${p.name}" href="${p.demo}">${p.linkLabel || "Live demo"} ${icon('external')}</a>`
     : `<button hidden data-dialog="${p.art}" aria-haspopup="dialog" aria-label="Project details for ${p.name}">Project details ${icon('arrow')}</button>`;
   const dialog = p.details ? `
     <dialog id="${p.art}" aria-labelledby="${p.art}-title">
